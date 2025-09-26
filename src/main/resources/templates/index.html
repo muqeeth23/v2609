@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" >
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vemu College</title>
+    <link href="/css/tailwind.css" rel="stylesheet" />
+    <script src="/js/darkmode-toggle.js" defer></script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+<header class="flex justify-between items-center p-4 shadow-md">
+    <h1 class="text-3xl font-bold">Vemu College</h1>
+    <button id="dark-mode-toggle" class="bg-gray-300 dark:bg-gray-700 rounded p-2">Toggle Dark Mode</button>
+</header>
+
+<main class="flex flex-col justify-center items-center min-h-screen p-10 space-y-10">
+    <h2 class="text-4xl font-extrabold animate-bounce">Welcome to Vemu College</h2>
+    <p class="text-xl max-w-lg text-center animate-pulse">Empowering students with access to quality courses and materials.</p>
+    <div class="space-x-6">
+        <a href="/login" class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg animate-fadeIn">Student Login</a>
+        <a href="/signup" class="px-6 py-3 bg-green-600 hover:bg-green-700 text-white rounded-lg animate-fadeIn">Sign Up</a>
+        <a href="/admin/upload" class="px-6 py-3 bg-red-600 hover:bg-red-700 text-white rounded-lg animate-fadeIn">Admin Upload</a>
+    </div>
+</main>
+
+<footer class="p-4 text-center text-gray-600 dark:text-gray-400">
+    &copy; 2025 Vemu College
+</footer>
+
+</body>
+</html>
